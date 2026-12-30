@@ -1,0 +1,51 @@
+{
+  "hubTitle": "功夫外卖 · 试玩合集",
+  "hubSubtitle": "多分支玩法原型实时试玩 · 手机竖屏 / 横屏 & PC 浏览器免安装直开",
+  "updatedAt": "2026-12-30",
+  "demos": [
+    {
+      "id": "plan-a",
+      "branch": "方案 A · 俯视导航版",
+      "title": "功夫外卖 · 晴日微缩导航",
+      "subtitle": "90° 纯俯视运河街区 + 零点击交互圈排队 + 物理保温箱堆叠",
+      "description": "像高德导航一样俯瞰整座晴日运河城：手指按住拖动扫过店铺餐食图标自动排线取餐，餐食实时按平放叠盒、汤碗防洒、杯托直立装进底部保温箱；取餐后顾客头像才在目的地亮起。下班进入 16 节点渐进科技树，亲手建起穿堂暗巷、跨河便桥与立交高架。",
+      "playUrl": "./demos/plan-a/index.html",
+      "desktopThumb": "./assets/plan-a-desktop.jpg",
+      "mobileThumb": "./assets/plan-a-mobile.jpg",
+      "accent": "#087F5B",
+      "badgeColor": "#E2F3EC",
+      "badgeText": "#087F5B",
+      "tags": ["方案 A", "俯视导航", "保温箱堆叠", "路线规划", "手机竖屏"],
+      "controls": "手机竖屏：按住拖动扫餐食装包、满箱扫顾客头像送达；PC：移动鼠标零点击排队",
+      "highlights": [
+        "竖屏智能旋转全城一屏尽收，中文标识正立清晰",
+        "平放叠盒 / 汤碗防洒 / 杯托直立真实装包透视",
+        "16 节点渐进迷雾科技树 + 3 条物理城建捷径"
+      ],
+      "engine": "Godot 4.8 WebGL2",
+      "status": "推荐体验"
+    },
+    {
+      "id": "plan-b",
+      "branch": "方案 B · 路线 2 波次版",
+      "title": "功夫狂飙 · 扫店装货一口气甩空",
+      "subtitle": "45° 立体街景 + 两拍波次节奏 + 高窗抛物线甩单 + 双城区切换",
+      "description": "高频解压的增量短局节奏！第一拍在美食街慢速扫店装货，认准金色「热需 ×1.5」餐食装满保温箱自动加速；第二拍冲进 2~4 层民居/写字楼一口气抛物线甩空触发「清箱暴击」与「单王燃时刻」，顺手飞吻迷晕保安、飞跃路障。点满 3 项科技直接解锁「晴空写字楼群」！",
+      "playUrl": "./demos/plan-b/index.html",
+      "desktopThumb": "./assets/plan-b-desktop.jpg",
+      "mobileThumb": "./assets/plan-b-mobile.jpg",
+      "accent": "#D65435",
+      "badgeColor": "#FDECE6",
+      "badgeText": "#B43E22",
+      "tags": ["方案 B", "波次甩单", "45° 立体", "双城区", "手机竖屏"],
+      "controls": "手机竖屏：按住拖动扫店铺装货、扫高窗头像抛餐与飞吻保安；PC：移动鼠标零点击横扫",
+      "highlights": [
+        "美食街补货 → 高楼甩空清箱暴击，爽感清晰不考极限反应",
+        "老城烟火巷 ⇄ 晴空写字楼群双城区无缝切换，含屋顶 VIP 单",
+        "后期解锁双手齐抛、随行无人机、万人迷光环与影分身"
+      ],
+      "engine": "Godot 4.8 WebGL2",
+      "status": "最新波次"
+    }
+  ]
+}

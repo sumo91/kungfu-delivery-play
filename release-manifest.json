@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "sourceSha": "e92aa30984fe41b54dfa5676f8058faf3c756098",
+  "buildDate": "2026-12-30T09:42:50Z",
+  "publishReady": false,
+  "godotVersion": "4.8.stable",
+  "target": "web-webgl2-nothreads",
+  "verifiedLanes": [
+    "KungFuDelivery integrated 4/4 (20 unit tests + boot-smoke + core-loop)",
+    "KungFuDash integrated 4/4 (18 unit tests + boot-smoke + core-loop)",
+    "Portrait 540x960 & Landscape 1440x900 visual self-check",
+    "Flight Deck autoload stripped in isolated WebGL2 export"
+  ],
+  "unverifiedItems": [
+    "Real physical iOS Safari / Android Chrome / WeChat WebView touch playtest",
+    "Web runtime performance benchmark",
+    "Automated visual regression baseline"
+  ],
+  "artifacts": [
+    {
+      "path": "index.html",
+      "size": 17690,
+      "sha256": "2495c4b4546eacb7af85495202e25e948d8ea18d8da2a400550f3555535e3a76"
+    },
+    {
+      "path": "demos.json",
+      "size": 3030,
+      "sha256": "0142398c945072786ae7da8d0660481269069d43c98634eaec45b3e551190d48"
+    },
+    {
+      "path": "demos/plan-a/index.html",
+      "size": 5545,
+      "sha256": "51071dea5a24a2d2cbd59e0adf9f77130972d9ed4d081eeb6653bd13b399a488"
+    },
+    {
+      "path": "demos/plan-a/index.pck",
+      "size": 7700628,
+      "sha256": "55045c641063011c6a8866273bf617930115efe00089b3fd063d19b130556ac7"
+    },
+    {
+      "path": "demos/plan-a/index.wasm",
+      "size": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    },
+    {
+      "path": "demos/plan-b/index.html",
+      "size": 5556,
+      "sha256": "28bcb52196cd92270e4c779551ca253b600c167f13fc37b889e2cfba3f3785e9"
+    },
+    {
+      "path": "demos/plan-b/index.pck",
+      "size": 7680068,
+      "sha256": "5e754be168e5259f5074c3c8fabdb667f9fe84948609533791aeaf5fd3090ce9"
+    },
+    {
+      "path": "demos/plan-b/index.wasm",
+      "size": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    }
+  ]
+}
