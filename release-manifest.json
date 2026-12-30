@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceSha": "e92aa30984fe41b54dfa5676f8058faf3c756098",
-  "buildDate": "2026-12-30T09:42:50Z",
+  "buildDate": "2026-12-30T10:03:58Z",
   "publishReady": false,
   "godotVersion": "4.8.stable",
   "target": "web-webgl2-nothreads",
@@ -9,7 +9,9 @@
     "KungFuDelivery integrated 4/4 (20 unit tests + boot-smoke + core-loop)",
     "KungFuDash integrated 4/4 (18 unit tests + boot-smoke + core-loop)",
     "Portrait 540x960 & Landscape 1440x900 visual self-check",
-    "Flight Deck autoload stripped in isolated WebGL2 export"
+    "Flight Deck autoload stripped in isolated WebGL2 export",
+    "HungerCity exp/crossroad-pinball integrated 4/4 (36 unit tests / 1459 assertions + boot-smoke + mvp-loop)",
+    "HungerCity responsive 1440x900, 540x960, 390x844 visual self-check & isolated PCK smoke"
   ],
   "unverifiedItems": [
     "Real physical iOS Safari / Android Chrome / WeChat WebView touch playtest",
@@ -19,13 +21,13 @@
   "artifacts": [
     {
       "path": "index.html",
-      "size": 17690,
-      "sha256": "2495c4b4546eacb7af85495202e25e948d8ea18d8da2a400550f3555535e3a76"
+      "size": 19112,
+      "sha256": "278379bd54d82de8bb147d601302debbd3056254889810e9ca08edccbb5b62e3"
     },
     {
       "path": "demos.json",
-      "size": 3030,
-      "sha256": "0142398c945072786ae7da8d0660481269069d43c98634eaec45b3e551190d48"
+      "size": 4592,
+      "sha256": "9cfdbc10f214ff9baeb51f559dc25d3cd27fe6be1291b85b05a1ad4d148ef3c0"
     },
     {
       "path": "demos/plan-a/index.html",
@@ -56,6 +58,23 @@
       "path": "demos/plan-b/index.wasm",
       "size": 32012415,
       "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    },
+    {
+      "path": "demos/plan-c/index.html",
+      "size": 5585,
+      "sha256": "9b19cd3f5160c7049e6dea852a773a4ea17856f2e26b82b8c9485415a36e868b"
+    },
+    {
+      "path": "demos/plan-c/index.pck",
+      "size": 7667992,
+      "sha256": "64d19ad1fe668062d9fca2ffcb6e499e266f4f7c2f4970e4043842d2f07fad89"
+    },
+    {
+      "path": "demos/plan-c/index.wasm",
+      "size": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
     }
-  ]
+  ],
+  "hungerCitySourceSha": "818e01c1f5663146ec5c5deea522b4fad29616d2",
+  "hungerCityBranch": "exp/crossroad-pinball"
 }

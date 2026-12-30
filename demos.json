@@ -46,6 +46,28 @@
       ],
       "engine": "Godot 4.8 WebGL2",
       "status": "最新波次"
+    },
+    {
+      "id": "plan-c",
+      "branch": "方案 C · 环岛弹珠台",
+      "title": "饿城 · 环岛弹珠送餐",
+      "subtitle": "日间波普漫画 + 喷泉大环岛车河 + 有限射程接力与吃饱反弹",
+      "description": "告别杂兵噪音，让巨型带数字的外卖餐盒成为全场主角！在川流不息的 26~52 辆微缩车河之间摆放并旋转咏春交替桩、达文西高抛蹦床、黑手党复制门、广场舞大妈与醉拳老汤池，看预览线实时标出「× 落地」与「高抛越车」；喂饱一栋楼立刻爆红包并变成弹性大肚子挡板，把多余餐盒 Duang 弹向全城！",
+      "playUrl": "./demos/plan-c/index.html",
+      "desktopThumb": "./assets/plan-c-desktop.jpg",
+      "mobileThumb": "./assets/plan-c-mobile.jpg",
+      "accent": "#E84A3C",
+      "badgeColor": "#FFE4E0",
+      "badgeText": "#C23125",
+      "tags": ["方案 C", "弹珠台", "环岛车流", "波普漫画", "手机竖屏"],
+      "controls": "手机/PC：点击小铺矢量简图卡片购买，点环岛「＋」落位自动瞄准，点击机关可随时旋转方向或换位，开炮后一键触发超级五连发",
+      "highlights": [
+        "有限抛物线射程 + 诚实预览线（「× 落地」「× 易撞车」「高抛越车 ✓」）",
+        "4 栋独立饱腹楼 + 吃饱变弹性大肚子挡板（Duang! 饱腹反弹）",
+        "12 种机关/宝物全配矢量机制简图，竖屏手机大按钮单手直玩"
+      ],
+      "engine": "Godot 4.8 WebGL2",
+      "status": "全新弹珠"
     }
   ]
 }
