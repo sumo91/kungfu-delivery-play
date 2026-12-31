@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceSha": "e92aa30984fe41b54dfa5676f8058faf3c756098",
-  "buildDate": "2026-12-30T10:28:03Z",
+  "buildDate": "2026-12-31T16:18:23Z",
   "publishReady": false,
   "godotVersion": "4.8.stable",
   "target": "web-webgl2-nothreads",
@@ -13,7 +13,9 @@
     "HungerCity exp/crossroad-pinball integrated 4/4 (36 unit tests / 1459 assertions + boot-smoke + mvp-loop)",
     "HungerCity responsive 1440x900, 540x960, 390x844 visual self-check & isolated PCK smoke",
     "HungerCity main v0.5.1 integrated 4/4 (41 unit tests / 4221 assertions + boot-smoke + mvp-loop)",
-    "HungerCity main 3D gl_compatibility 1440x900, 540x960, 390x844 visual self-check & isolated PCK smoke"
+    "HungerCity main 3D gl_compatibility 1440x900, 540x960, 390x844 visual self-check & isolated PCK smoke",
+    "HungerCity exp/wuxia-inn-relay integrated 4/4 (18 unit tests / 476 assertions + boot-smoke + mvp-loop)",
+    "HungerCity exp/wuxia-inn-relay 3D Toy-Voxel gl_compatibility 7-resolution responsive visual self-check (540x960, 390x844, 750x1334, 768x1024, 844x390, 932x430, 1440x900) & isolated PCK smoke"
   ],
   "unverifiedItems": [
     "Real physical iOS Safari / Android Chrome / WeChat WebView touch playtest",
@@ -23,13 +25,13 @@
   "artifacts": [
     {
       "path": "index.html",
-      "size": 20674,
-      "sha256": "b0868a67cd671ac2c50fc58eda011d26592d007341d93dd8ed8767d8b7c66f54"
+      "size": 22343,
+      "sha256": "69232314892a5216f58198eb8f4452967d796ee1861305385faa1f94fa01a53a"
     },
     {
       "path": "demos.json",
-      "size": 6173,
-      "sha256": "493c757dc9a1d94471c11db809ea6af8f5e0dcdd8da41b811e6ecd51d3c67d51"
+      "size": 7863,
+      "sha256": "f661f91a8fccfea13af2d7ff427c172d804024c017c12566ca0b26ea56d0a1d0"
     },
     {
       "path": "demos/plan-a/index.html",
@@ -90,10 +92,27 @@
       "path": "demos/plan-d/index.wasm",
       "size": 32012415,
       "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    },
+    {
+      "path": "demos/plan-e/index.html",
+      "size": 6827,
+      "sha256": "e2755dc989908acbba5cce02acf7e9cddaef58b8f9183c989705ae8afbc1ebe9"
+    },
+    {
+      "path": "demos/plan-e/index.pck",
+      "size": 7659068,
+      "sha256": "5be0e372416bedb92f731e176df484c05c3afabaf1c09b3a388eeb0a4500ab0a"
+    },
+    {
+      "path": "demos/plan-e/index.wasm",
+      "size": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
     }
   ],
   "hungerCitySourceSha": "818e01c1f5663146ec5c5deea522b4fad29616d2",
   "hungerCityBranch": "exp/crossroad-pinball",
   "hungerCityMainSourceSha": "c1b81ddf4791646600e103db11755c5765654a1b",
-  "hungerCityMainBranch": "main"
+  "hungerCityMainBranch": "main",
+  "hungerCityWuxiaSourceSha": "068d0f17746604f4f923122b4ccd702c58c6a78f",
+  "hungerCityWuxiaBranch": "exp/wuxia-inn-relay"
 }
