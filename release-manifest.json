@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceSha": "e92aa30984fe41b54dfa5676f8058faf3c756098",
-  "buildDate": "2026-12-31T17:00:24Z",
+  "buildDate": "2026-12-31T17:40:58Z",
   "publishReady": false,
   "godotVersion": "4.8.stable",
   "target": "web-webgl2-nothreads",
@@ -15,7 +15,9 @@
     "HungerCity main v0.5.1 integrated 4/4 (41 unit tests / 4221 assertions + boot-smoke + mvp-loop)",
     "HungerCity main 3D gl_compatibility 1440x900, 540x960, 390x844 visual self-check & isolated PCK smoke",
     "HungerCity exp/wuxia-inn-relay integrated 4/4 (18 unit tests / 476 assertions + boot-smoke + mvp-loop)",
-    "HungerCity exp/wuxia-inn-relay 3D Toy-Voxel gl_compatibility 7-resolution responsive visual self-check (540x960, 390x844, 750x1334, 768x1024, 844x390, 932x430, 1440x900) & isolated PCK smoke"
+    "HungerCity exp/wuxia-inn-relay 3D Toy-Voxel gl_compatibility 7-resolution responsive visual self-check (540x960, 390x844, 750x1334, 768x1024, 844x390, 932x430, 1440x900) & isolated PCK smoke",
+    "HungerCity exp/wuxia-puzzle integrated 4/4 (14 unit tests / 1493 assertions + 20-level 60/60-star solver gate + boot-smoke + mvp-loop)",
+    "HungerCity exp/wuxia-puzzle 7-resolution responsive UI & emulated-touch check (140 level clears) + isolated PCK smoke"
   ],
   "unverifiedItems": [
     "Real physical iOS Safari / Android Chrome / WeChat WebView touch playtest",
@@ -25,13 +27,13 @@
   "artifacts": [
     {
       "path": "index.html",
-      "size": 22343,
-      "sha256": "69232314892a5216f58198eb8f4452967d796ee1861305385faa1f94fa01a53a"
+      "size": 23921,
+      "sha256": "95143c1646ea8af4fbc52ca5d310da97091eaec05d234b96b72575177fa97d42"
     },
     {
       "path": "demos.json",
-      "size": 7863,
-      "sha256": "f661f91a8fccfea13af2d7ff427c172d804024c017c12566ca0b26ea56d0a1d0"
+      "size": 9559,
+      "sha256": "e73dac7fe7409913425c389080dcee97552bee95f62df5f53866abd780b50f42"
     },
     {
       "path": "demos/plan-a/index.html",
@@ -107,6 +109,21 @@
       "path": "demos/plan-e/index.wasm",
       "size": 32012415,
       "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
+    },
+    {
+      "path": "demos/plan-f/index.html",
+      "size": 7200,
+      "sha256": "e99b124addb0be031a199e46bfec4331c04efc10c9e5631be3faec75b7187d27"
+    },
+    {
+      "path": "demos/plan-f/index.pck",
+      "size": 7662148,
+      "sha256": "fd59d1c711e2f3abe003a9d43a3e2e2f0d63b3e0a86798c70ad3bfbb65ef679e"
+    },
+    {
+      "path": "demos/plan-f/index.wasm",
+      "size": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
     }
   ],
   "hungerCitySourceSha": "818e01c1f5663146ec5c5deea522b4fad29616d2",
@@ -114,5 +131,7 @@
   "hungerCityMainSourceSha": "c1b81ddf4791646600e103db11755c5765654a1b",
   "hungerCityMainBranch": "main",
   "hungerCityWuxiaSourceSha": "4a8123a316303b3416dde91301877afe97fa6e68",
-  "hungerCityWuxiaBranch": "exp/wuxia-inn-relay"
+  "hungerCityWuxiaBranch": "exp/wuxia-inn-relay",
+  "hungerCityPuzzleSourceSha": "23e00dac2307489b607cb507c53558e56d5a9c10",
+  "hungerCityPuzzleBranch": "exp/wuxia-puzzle"
 }

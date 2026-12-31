@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+		<title>武林传菜楼 · 传菜试炼（方案 F · 20 关渐进解谜）</title>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+		<link rel="apple-touch-icon" href="index.apple-touch-icon.png" />
+		<style>
+html, body, #canvas {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+html, body {
+	background-color: #322238;
+	position: fixed;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	height: 100dvh;
+	overflow: hidden;
+	overscroll-behavior: none;
+	font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html, body, canvas {
+	touch-action: none;
+	user-select: none;
+	-webkit-user-select: none;
+	-webkit-touch-callout: none;
+	-webkit-tap-highlight-color: transparent;
+}
+
+#canvas {
+	display: block;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#hub-back {
+	position: fixed;
+	left: 0;
+	top: max(100px, calc(env(safe-area-inset-top) + 98px));
+	z-index: 20;
+	display: inline-flex;
+	align-items: center;
+	gap: 3px;
+	padding: 6px 10px 6px 7px;
+	border-radius: 0 999px 999px 0;
+	background: rgba(50, 34, 56, 0.88);
+	border: 1.5px solid rgba(255, 183, 60, 0.55);
+	border-left: 0;
+	color: #fff8e8;
+	text-decoration: none;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	box-shadow: 0 4px 12px rgba(20, 12, 26, 0.35);
+	transition: background 0.15s, padding-left 0.15s;
+}
+
+@media (max-aspect-ratio: 1/1) {
+	#hub-back {
+		top: max(84px, calc(env(safe-area-inset-top) + 82px));
+	}
+}
+
+#hub-back:hover, #hub-back:active {
+	background: rgba(206, 48, 48, 0.94);
+	padding-left: 11px;
+}
+
+#status {
+	position: fixed;
+	inset: 0;
+	background: #322238;
+	background-image:
+		linear-gradient(to right, rgba(255, 240, 188, 0.05) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(255, 240, 188, 0.05) 1px, transparent 1px);
+	background-size: 28px 28px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 14px;
+	padding: 24px;
+	z-index: 30;
+	visibility: hidden;
+}
+
+.loader-card {
+	width: min(340px, 88vw);
+	background: #fff9e9;
+	border: 2.5px solid #2b1d2e;
+	border-radius: 20px;
+	padding: 24px 22px;
+	text-align: center;
+	box-shadow: 0 10px 0 rgba(0, 0, 0, 0.28);
+}
+
+.loader-badge {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	background: #e6f4ea;
+	color: #156d4a;
+	font-size: 12px;
+	font-weight: 700;
+	margin-bottom: 10px;
+}
+
+.loader-title {
+	margin: 0;
+	font-size: 21px;
+	color: #2b1d2e;
+}
+
+.loader-sub {
+	margin: 6px 0 16px;
+	font-size: 13px;
+	color: #635362;
+	line-height: 1.5;
+}
+
+.bar-track {
+	width: 100%;
+	height: 11px;
+	background: #eadfc8;
+	border: 1.5px solid #2b1d2e;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+#bar-fill {
+	width: 8%;
+	height: 100%;
+	background: linear-gradient(90deg, #1b8a5a, #ffb73c);
+	border-radius: 999px;
+	transition: width 0.12s ease;
+}
+
+#bar-text {
+	margin-top: 10px;
+	font-size: 12.5px;
+	font-weight: 600;
+	color: #635362;
+}
+
+#status-notice {
+	display: none;
+	margin-top: 12px;
+	background: #fdece6;
+	border: 1px solid #e7b5a7;
+	border-radius: 12px;
+	color: #9e2f19;
+	font-size: 13px;
+	line-height: 1.5;
+	padding: 10px 12px;
+	text-align: left;
+}
+
+#reload-btn {
+	display: none;
+	margin-top: 12px;
+	width: 100%;
+	height: 40px;
+	border-radius: 12px;
+	border: 2px solid #2b1d2e;
+	background: #ffb73c;
+	color: #2b1d2e;
+	font-size: 14px;
+	font-weight: 700;
+	cursor: pointer;
+}
+		</style>
+	</head>
+	<body>
+		<a id="hub-back" href="../../index.html" aria-label="返回试玩合集">‹ 合集</a>
+		<canvas id="canvas">Your browser does not support the canvas tag.</canvas>
+
+		<noscript>请启用浏览器 JavaScript 以试玩。</noscript>
+
+		<div id="status">
+			<div class="loader-card">
+				<span class="loader-badge">方案 F · 5 章 20 关渐进解谜</span>
+				<h1 class="loader-title">武林传菜楼 · 传菜试炼</h1>
+				<p class="loader-sub">正在装载 20 道手绘体素功夫传菜谜题（支持手机竖屏 / 横屏，内置全解锁试玩）</p>
+				<div class="bar-track"><div id="bar-fill"></div></div>
+				<div id="bar-text">准备引擎中...</div>
+				<div id="status-notice"></div>
+				<button id="reload-btn" type="button" onclick="window.location.reload()">重新加载客栈</button>
+			</div>
+		</div>
+
+		<script src="index.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":7662148,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const canvas = document.getElementById('canvas');
+	const statusOverlay = document.getElementById('status');
+	const barFill = document.getElementById('bar-fill');
+	const barText = document.getElementById('bar-text');
+	const statusNotice = document.getElementById('status-notice');
+	const reloadBtn = document.getElementById('reload-btn');
+	let initializing = true;
+
+	function showProgress() {
+		if (!initializing) return;
+		statusOverlay.style.display = 'flex';
+		statusOverlay.style.pointerEvents = 'auto';
+		statusOverlay.style.visibility = 'visible';
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		statusOverlay.style.display = 'flex';
+		statusOverlay.style.pointerEvents = 'auto';
+		statusOverlay.style.visibility = 'visible';
+		statusNotice.style.display = 'block';
+		reloadBtn.style.display = 'block';
+		statusNotice.textContent = (err instanceof Error) ? err.message : String(err || '加载失败，请刷新重试');
+		barText.textContent = '加载中断';
+		initializing = false;
+	}
+
+	canvas.addEventListener('webglcontextlost', function (e) {
+		e.preventDefault();
+		statusOverlay.style.display = 'flex';
+		statusOverlay.style.pointerEvents = 'auto';
+		statusOverlay.style.visibility = 'visible';
+		statusNotice.style.display = 'block';
+		reloadBtn.style.display = 'block';
+		statusNotice.textContent = '手机后台切换导致 WebGL 画面上下文重置，点击下方按钮即可从自动存档继续。';
+		barText.textContent = '画面已暂停';
+	}, false);
+
+	const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+	if (missing.length !== 0) {
+		displayFailureNotice('当前浏览器缺少运行所需特性：' + missing.join(', '));
+	} else {
+		showProgress();
+		engine.startGame({
+			onProgress: function (current, total) {
+				if (current > 0 && total > 0) {
+					const pct = Math.min(100, Math.round((current / total) * 100));
+					barFill.style.width = Math.max(8, pct) + '%';
+					barText.textContent = '正在加载资源 ' + pct + '%';
+				} else {
+					barText.textContent = '正在初始化 WebGL2...';
+				}
+			},
+		}).then(() => {
+			statusOverlay.style.visibility = 'hidden';
+			statusOverlay.style.display = 'none';
+			statusOverlay.style.pointerEvents = 'none';
+			initializing = false;
+		}, displayFailureNotice);
+	}
+}());
+		</script>
+	</body>
+</html>
