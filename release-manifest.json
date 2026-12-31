@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceSha": "e92aa30984fe41b54dfa5676f8058faf3c756098",
-  "buildDate": "2026-12-31T16:18:23Z",
+  "buildDate": "2026-12-31T17:00:24Z",
   "publishReady": false,
   "godotVersion": "4.8.stable",
   "target": "web-webgl2-nothreads",
@@ -95,13 +95,13 @@
     },
     {
       "path": "demos/plan-e/index.html",
-      "size": 6827,
-      "sha256": "e2755dc989908acbba5cce02acf7e9cddaef58b8f9183c989705ae8afbc1ebe9"
+      "size": 7173,
+      "sha256": "bf4eb3c82785e8ff73c584455b625ea51ca8735905fcd79a152de2965efc9aef"
     },
     {
       "path": "demos/plan-e/index.pck",
-      "size": 7659068,
-      "sha256": "5be0e372416bedb92f731e176df484c05c3afabaf1c09b3a388eeb0a4500ab0a"
+      "size": 7659292,
+      "sha256": "b27fa9dfcb04e0a51211d2630c71ba18aeb22fc332604d39054288e8fb920ad6"
     },
     {
       "path": "demos/plan-e/index.wasm",
@@ -113,6 +113,6 @@
   "hungerCityBranch": "exp/crossroad-pinball",
   "hungerCityMainSourceSha": "c1b81ddf4791646600e103db11755c5765654a1b",
   "hungerCityMainBranch": "main",
-  "hungerCityWuxiaSourceSha": "068d0f17746604f4f923122b4ccd702c58c6a78f",
+  "hungerCityWuxiaSourceSha": "4a8123a316303b3416dde91301877afe97fa6e68",
   "hungerCityWuxiaBranch": "exp/wuxia-inn-relay"
 }
